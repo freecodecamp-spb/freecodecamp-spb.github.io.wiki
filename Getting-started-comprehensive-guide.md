@@ -6,10 +6,10 @@ Welcome to the freecodecamp-spb.github.io wiki!
 ## Путь через интерфейс
 - Нужно установить Гит. Вот [ссылка](https://git-scm.com/downloads)), думаю в 2016 не нужно объяснять дальше. 
 - Так как ты выбрал путь через интерфейс, тебе нужен интерфейс (программа, понимающая клики). На самом деле, когда ты установил гит, у тебя появился один (он называется Git GUI), но он не выглядит очень здорово. 
-Моя рекомендация - [Дерево источников]((https://www.sourcetreeapp.com/)). Есть ещё [ГитХаб клиент]((https://github.com/blog/1127-github-for-windows)), но, возможно, это шутка.
+Моя рекомендация - [Дерево источников]((https://www.sourcetreeapp.com/)). Есть ещё [ГитХаб клиент](https://github.com/blog/1127-github-for-windows)), но, возможно, это шутка.
 - Итак, установки закончены. Продолжаем на примере SourceTree.
 - Кликнуть _Clone / New_
-- В поле _Source Path / Path_ вставь ссылку этого репозитория и нажми _Clone_ . Если не сможешь найти сам, [вот она]((https://github.com/freecodecamp-spb/freecodecamp-spb.github.io.git))
+- В поле _Source Path / Path_ вставь ссылку этого репозитория и нажми _Clone_ . Если не сможешь найти сам, [вот она](https://github.com/freecodecamp-spb/freecodecamp-spb.github.io.git))
 - Нажми _Branches_, вкладку _New Branch_ и введи название ветки _personalpage/${yourname}_ .
 - Скоро конец. SourseTree можно свернуть
 - Найди, директорию клонированного репозитория, в папке participants создай папку ${yourname}.
